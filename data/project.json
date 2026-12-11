@@ -1,0 +1,890 @@
+{
+ "crews": [
+  {
+   "capacity": 4,
+   "id": "C1",
+   "name": "Survey crew",
+   "size": 4
+  },
+  {
+   "capacity": 10,
+   "id": "C2",
+   "name": "Earthworks crew",
+   "size": 10
+  },
+  {
+   "capacity": 12,
+   "id": "C3",
+   "name": "Piling crew A",
+   "size": 12
+  },
+  {
+   "capacity": 12,
+   "id": "C4",
+   "name": "Piling crew B",
+   "size": 12
+  },
+  {
+   "capacity": 16,
+   "id": "C5",
+   "name": "Rebar and formwork crew",
+   "size": 16
+  },
+  {
+   "capacity": 10,
+   "id": "C6",
+   "name": "Concrete crew",
+   "size": 10
+  },
+  {
+   "capacity": 14,
+   "id": "C7",
+   "name": "Girder erection crew",
+   "size": 14
+  },
+  {
+   "capacity": 8,
+   "id": "C8",
+   "name": "Track crew",
+   "size": 8
+  }
+ ],
+ "equipment": [
+  {
+   "id": "E1",
+   "kind": "piling",
+   "name": "Rotary pile driver rig"
+  },
+  {
+   "id": "E2",
+   "kind": "lifting",
+   "name": "Crawler crane 150t"
+  },
+  {
+   "id": "E3",
+   "kind": "lifting",
+   "name": "Gantry crane 900t"
+  },
+  {
+   "id": "E4",
+   "kind": "concreting",
+   "name": "Concrete pump truck"
+  },
+  {
+   "id": "E5",
+   "kind": "concreting",
+   "name": "Batching plant 120m3/h"
+  },
+  {
+   "id": "E6",
+   "kind": "lifting",
+   "name": "Tower crane QTZ80"
+  }
+ ],
+ "materials": [
+  {
+   "id": "M1",
+   "lead_days": 7,
+   "name": "Rebar HRB400",
+   "unit": "t"
+  },
+  {
+   "id": "M2",
+   "lead_days": 2,
+   "name": "Concrete C50",
+   "unit": "m3"
+  },
+  {
+   "id": "M3",
+   "lead_days": 14,
+   "name": "Steel formwork",
+   "unit": "sets"
+  },
+  {
+   "id": "M4",
+   "lead_days": 21,
+   "name": "Prestressing strands",
+   "unit": "t"
+  },
+  {
+   "id": "M5",
+   "lead_days": 30,
+   "name": "Bridge bearings",
+   "unit": "sets"
+  },
+  {
+   "id": "M6",
+   "lead_days": 10,
+   "name": "Waterproof membrane",
+   "unit": "m2"
+  },
+  {
+   "id": "M7",
+   "lead_days": 28,
+   "name": "Track slab panels",
+   "unit": "pcs"
+  },
+  {
+   "id": "M8",
+   "lead_days": 21,
+   "name": "UIC60 rails",
+   "unit": "t"
+  }
+ ],
+ "phases": [
+  {
+   "id": "PH1",
+   "name": "Site preparation"
+  },
+  {
+   "id": "PH2",
+   "name": "Pile foundations"
+  },
+  {
+   "id": "PH3",
+   "name": "Pile caps and piers"
+  },
+  {
+   "id": "PH4",
+   "name": "Box girders"
+  },
+  {
+   "id": "PH5",
+   "name": "Deck and track"
+  }
+ ],
+ "project": {
+  "description": "Six-pier elevated viaduct section: bored piles, pile caps, pier shafts, precast box girders, deck and track slab.",
+  "location": "Weifang, Shandong, China",
+  "name": "Weisu High-Speed Rail Viaduct, Section K12+300–K15+800",
+  "start_date": "2026-09-01"
+ },
+ "risks": [
+  {
+   "detail": "Batching plant output capped while the second mixer is repaired; C50 deliveries slip 2–3 days.",
+   "id": "R1",
+   "impact": "high",
+   "likelihood": "high",
+   "name": "Concrete supply delay"
+  },
+  {
+   "detail": "October rain slows open excavation and pile head treatment.",
+   "id": "R2",
+   "impact": "medium",
+   "likelihood": "medium",
+   "name": "Heavy rain season"
+  },
+  {
+   "detail": "Unmapped power cable near pier P3 pile positions; relocation needs the utility company.",
+   "id": "R3",
+   "impact": "high",
+   "likelihood": "medium",
+   "name": "Underground utility conflict"
+  },
+  {
+   "detail": "Client review of pier P5 height against the flood level may add 1.5 m of shaft.",
+   "id": "R4",
+   "impact": "high",
+   "likelihood": "low",
+   "name": "Design change: pier height"
+  },
+  {
+   "detail": "Rebar prices up 8% this quarter; procurement window may slip.",
+   "id": "R5",
+   "impact": "low",
+   "likelihood": "medium",
+   "name": "Rebar price surge"
+  },
+  {
+   "detail": "900t gantry crane is a single point of failure for girder erection; no spare on site.",
+   "id": "R6",
+   "impact": "high",
+   "likelihood": "low",
+   "name": "Gantry crane breakdown"
+  },
+  {
+   "detail": "Formwork carpenters are shared with the neighbouring section and may be pulled away.",
+   "id": "R7",
+   "impact": "medium",
+   "likelihood": "medium",
+   "name": "Labour shortage"
+  },
+  {
+   "detail": "Two piles at P2 failed the low-strain test; retest and possible grouting.",
+   "id": "R8",
+   "impact": "medium",
+   "likelihood": "low",
+   "name": "Pile integrity rework"
+  },
+  {
+   "detail": "Dust control inspections can halt earthworks on high-pollution days.",
+   "id": "R9",
+   "impact": "medium",
+   "likelihood": "low",
+   "name": "Environmental stop-work"
+  },
+  {
+   "detail": "Night-only haulage on the county road serving piers P5–P6.",
+   "id": "R10",
+   "impact": "low",
+   "likelihood": "medium",
+   "name": "Adjacent traffic restriction"
+  }
+ ],
+ "tasks": [
+  {
+   "crew": "C1",
+   "depends_on": [],
+   "dur": 5,
+   "equipment": [],
+   "id": "T01",
+   "materials": [],
+   "name": "Site survey and setting out",
+   "phase": "PH1",
+   "risk": [],
+   "status": "done"
+  },
+  {
+   "crew": "C2",
+   "depends_on": [
+    "T01"
+   ],
+   "dur": 10,
+   "equipment": [],
+   "id": "T02",
+   "materials": [
+    "M1"
+   ],
+   "name": "Access road and site compound",
+   "phase": "PH1",
+   "risk": [
+    "R9"
+   ],
+   "status": "done"
+  },
+  {
+   "crew": "C2",
+   "depends_on": [
+    "T02"
+   ],
+   "dur": 7,
+   "equipment": [
+    "E5"
+   ],
+   "id": "T03",
+   "materials": [],
+   "name": "Batching plant setup",
+   "phase": "PH1",
+   "risk": [],
+   "status": "done"
+  },
+  {
+   "crew": "C3",
+   "depends_on": [
+    "T03"
+   ],
+   "dur": 12,
+   "equipment": [
+    "E1"
+   ],
+   "id": "T04",
+   "materials": [
+    "M2"
+   ],
+   "name": "Trial pile and load test",
+   "phase": "PH1",
+   "risk": [
+    "R8"
+   ],
+   "status": "done"
+  },
+  {
+   "crew": "C3",
+   "depends_on": [
+    "T04"
+   ],
+   "dur": 18,
+   "equipment": [
+    "E1"
+   ],
+   "id": "T05",
+   "materials": [
+    "M1",
+    "M2"
+   ],
+   "name": "P1 bored piles (8 piles)",
+   "phase": "PH2",
+   "risk": [],
+   "status": "done"
+  },
+  {
+   "crew": "C5",
+   "depends_on": [
+    "T05"
+   ],
+   "dur": 12,
+   "equipment": [
+    "E4"
+   ],
+   "id": "T06",
+   "materials": [
+    "M1",
+    "M2",
+    "M3"
+   ],
+   "name": "P1 pile cap",
+   "phase": "PH3",
+   "risk": [],
+   "status": "done"
+  },
+  {
+   "crew": "C5",
+   "depends_on": [
+    "T06"
+   ],
+   "dur": 20,
+   "equipment": [
+    "E6",
+    "E4"
+   ],
+   "id": "T07",
+   "materials": [
+    "M1",
+    "M2",
+    "M3"
+   ],
+   "name": "P1 pier shaft",
+   "phase": "PH3",
+   "risk": [
+    "R1",
+    "R7"
+   ],
+   "status": "delayed"
+  },
+  {
+   "crew": "C7",
+   "depends_on": [
+    "T07"
+   ],
+   "dur": 25,
+   "equipment": [
+    "E3"
+   ],
+   "id": "T08",
+   "materials": [
+    "M4",
+    "M5"
+   ],
+   "name": "P1 box girder erection",
+   "phase": "PH4",
+   "risk": [
+    "R6"
+   ],
+   "status": "planned"
+  },
+  {
+   "crew": "C3",
+   "depends_on": [
+    "T04"
+   ],
+   "dur": 18,
+   "equipment": [
+    "E1"
+   ],
+   "id": "T09",
+   "materials": [
+    "M1",
+    "M2"
+   ],
+   "name": "P2 bored piles (8 piles)",
+   "phase": "PH2",
+   "risk": [
+    "R8"
+   ],
+   "status": "done"
+  },
+  {
+   "crew": "C5",
+   "depends_on": [
+    "T09"
+   ],
+   "dur": 12,
+   "equipment": [
+    "E4"
+   ],
+   "id": "T10",
+   "materials": [
+    "M1",
+    "M2",
+    "M3"
+   ],
+   "name": "P2 pile cap",
+   "phase": "PH3",
+   "risk": [
+    "R5"
+   ],
+   "status": "in-progress"
+  },
+  {
+   "crew": "C5",
+   "depends_on": [
+    "T10"
+   ],
+   "dur": 20,
+   "equipment": [
+    "E6",
+    "E4"
+   ],
+   "id": "T11",
+   "materials": [
+    "M1",
+    "M2",
+    "M3"
+   ],
+   "name": "P2 pier shaft",
+   "phase": "PH3",
+   "risk": [],
+   "status": "planned"
+  },
+  {
+   "crew": "C7",
+   "depends_on": [
+    "T11"
+   ],
+   "dur": 25,
+   "equipment": [
+    "E3"
+   ],
+   "id": "T12",
+   "materials": [
+    "M4",
+    "M5"
+   ],
+   "name": "P2 box girder erection",
+   "phase": "PH4",
+   "risk": [
+    "R6"
+   ],
+   "status": "planned"
+  },
+  {
+   "crew": "C4",
+   "depends_on": [
+    "T04"
+   ],
+   "dur": 18,
+   "equipment": [
+    "E1"
+   ],
+   "id": "T13",
+   "materials": [
+    "M1",
+    "M2"
+   ],
+   "name": "P3 bored piles (8 piles)",
+   "phase": "PH2",
+   "risk": [
+    "R3"
+   ],
+   "status": "in-progress"
+  },
+  {
+   "crew": "C5",
+   "depends_on": [
+    "T13"
+   ],
+   "dur": 12,
+   "equipment": [
+    "E4"
+   ],
+   "id": "T14",
+   "materials": [
+    "M1",
+    "M2",
+    "M3"
+   ],
+   "name": "P3 pile cap",
+   "phase": "PH3",
+   "risk": [],
+   "status": "planned"
+  },
+  {
+   "crew": "C5",
+   "depends_on": [
+    "T14"
+   ],
+   "dur": 20,
+   "equipment": [
+    "E6",
+    "E4"
+   ],
+   "id": "T15",
+   "materials": [
+    "M1",
+    "M2",
+    "M3"
+   ],
+   "name": "P3 pier shaft",
+   "phase": "PH3",
+   "risk": [],
+   "status": "planned"
+  },
+  {
+   "crew": "C7",
+   "depends_on": [
+    "T15"
+   ],
+   "dur": 25,
+   "equipment": [
+    "E3"
+   ],
+   "id": "T16",
+   "materials": [
+    "M4",
+    "M5"
+   ],
+   "name": "P3 box girder erection",
+   "phase": "PH4",
+   "risk": [
+    "R6"
+   ],
+   "status": "planned"
+  },
+  {
+   "crew": "C3",
+   "depends_on": [
+    "T04"
+   ],
+   "dur": 20,
+   "equipment": [
+    "E1"
+   ],
+   "id": "T17",
+   "materials": [
+    "M1",
+    "M2"
+   ],
+   "name": "P4 bored piles (8 piles, hard ground)",
+   "phase": "PH2",
+   "risk": [],
+   "status": "planned"
+  },
+  {
+   "crew": "C5",
+   "depends_on": [
+    "T17"
+   ],
+   "dur": 12,
+   "equipment": [
+    "E4"
+   ],
+   "id": "T18",
+   "materials": [
+    "M1",
+    "M2",
+    "M3"
+   ],
+   "name": "P4 pile cap",
+   "phase": "PH3",
+   "risk": [],
+   "status": "planned"
+  },
+  {
+   "crew": "C5",
+   "depends_on": [
+    "T18"
+   ],
+   "dur": 20,
+   "equipment": [
+    "E6",
+    "E4"
+   ],
+   "id": "T19",
+   "materials": [
+    "M1",
+    "M2",
+    "M3"
+   ],
+   "name": "P4 pier shaft",
+   "phase": "PH3",
+   "risk": [],
+   "status": "planned"
+  },
+  {
+   "crew": "C7",
+   "depends_on": [
+    "T19"
+   ],
+   "dur": 25,
+   "equipment": [
+    "E3"
+   ],
+   "id": "T20",
+   "materials": [
+    "M4",
+    "M5"
+   ],
+   "name": "P4 box girder erection",
+   "phase": "PH4",
+   "risk": [
+    "R6"
+   ],
+   "status": "planned"
+  },
+  {
+   "crew": "C4",
+   "depends_on": [
+    "T04"
+   ],
+   "dur": 20,
+   "equipment": [
+    "E1"
+   ],
+   "id": "T21",
+   "materials": [
+    "M1",
+    "M2"
+   ],
+   "name": "P5 bored piles (8 piles, hard ground)",
+   "phase": "PH2",
+   "risk": [
+    "R4"
+   ],
+   "status": "planned"
+  },
+  {
+   "crew": "C5",
+   "depends_on": [
+    "T21"
+   ],
+   "dur": 12,
+   "equipment": [
+    "E4"
+   ],
+   "id": "T22",
+   "materials": [
+    "M1",
+    "M2",
+    "M3"
+   ],
+   "name": "P5 pile cap",
+   "phase": "PH3",
+   "risk": [],
+   "status": "planned"
+  },
+  {
+   "crew": "C5",
+   "depends_on": [
+    "T22"
+   ],
+   "dur": 20,
+   "equipment": [
+    "E6",
+    "E4"
+   ],
+   "id": "T23",
+   "materials": [
+    "M1",
+    "M2",
+    "M3"
+   ],
+   "name": "P5 pier shaft",
+   "phase": "PH3",
+   "risk": [
+    "R4"
+   ],
+   "status": "planned"
+  },
+  {
+   "crew": "C7",
+   "depends_on": [
+    "T23"
+   ],
+   "dur": 25,
+   "equipment": [
+    "E3"
+   ],
+   "id": "T24",
+   "materials": [
+    "M4",
+    "M5"
+   ],
+   "name": "P5 box girder erection",
+   "phase": "PH4",
+   "risk": [
+    "R6"
+   ],
+   "status": "planned"
+  },
+  {
+   "crew": "C4",
+   "depends_on": [
+    "T04"
+   ],
+   "dur": 20,
+   "equipment": [
+    "E1"
+   ],
+   "id": "T25",
+   "materials": [
+    "M1",
+    "M2"
+   ],
+   "name": "P6 bored piles (8 piles, hard ground)",
+   "phase": "PH2",
+   "risk": [
+    "R10"
+   ],
+   "status": "planned"
+  },
+  {
+   "crew": "C5",
+   "depends_on": [
+    "T25"
+   ],
+   "dur": 12,
+   "equipment": [
+    "E4"
+   ],
+   "id": "T26",
+   "materials": [
+    "M1",
+    "M2",
+    "M3"
+   ],
+   "name": "P6 pile cap",
+   "phase": "PH3",
+   "risk": [],
+   "status": "planned"
+  },
+  {
+   "crew": "C5",
+   "depends_on": [
+    "T26"
+   ],
+   "dur": 20,
+   "equipment": [
+    "E6",
+    "E4"
+   ],
+   "id": "T27",
+   "materials": [
+    "M1",
+    "M2",
+    "M3"
+   ],
+   "name": "P6 pier shaft",
+   "phase": "PH3",
+   "risk": [],
+   "status": "planned"
+  },
+  {
+   "crew": "C7",
+   "depends_on": [
+    "T27"
+   ],
+   "dur": 25,
+   "equipment": [
+    "E3"
+   ],
+   "id": "T28",
+   "materials": [
+    "M4",
+    "M5"
+   ],
+   "name": "P6 box girder erection",
+   "phase": "PH4",
+   "risk": [
+    "R6"
+   ],
+   "status": "planned"
+  },
+  {
+   "crew": "C2",
+   "depends_on": [
+    "T08",
+    "T12",
+    "T16",
+    "T20",
+    "T24",
+    "T28"
+   ],
+   "dur": 15,
+   "equipment": [],
+   "id": "T29",
+   "materials": [
+    "M6"
+   ],
+   "name": "Deck waterproofing and parapets",
+   "phase": "PH5",
+   "risk": [
+    "R2"
+   ],
+   "status": "planned"
+  },
+  {
+   "crew": "C8",
+   "depends_on": [
+    "T29"
+   ],
+   "dur": 20,
+   "equipment": [
+    "E2"
+   ],
+   "id": "T30",
+   "materials": [
+    "M7"
+   ],
+   "name": "Track slab installation",
+   "phase": "PH5",
+   "risk": [],
+   "status": "planned"
+  },
+  {
+   "crew": "C8",
+   "depends_on": [
+    "T30"
+   ],
+   "dur": 14,
+   "equipment": [
+    "E2"
+   ],
+   "id": "T31",
+   "materials": [
+    "M8"
+   ],
+   "name": "Catenary masts and rails",
+   "phase": "PH5",
+   "risk": [],
+   "status": "planned"
+  },
+  {
+   "crew": "C8",
+   "depends_on": [
+    "T31"
+   ],
+   "dur": 18,
+   "equipment": [],
+   "id": "T32",
+   "materials": [],
+   "name": "Systems testing and commissioning",
+   "phase": "PH5",
+   "risk": [],
+   "status": "planned"
+  },
+  {
+   "crew": "C1",
+   "depends_on": [
+    "T32"
+   ],
+   "dur": 10,
+   "equipment": [],
+   "id": "T33",
+   "materials": [],
+   "name": "Handover and documentation",
+   "phase": "PH5",
+   "risk": [],
+   "status": "planned"
+  }
+ ]
+}

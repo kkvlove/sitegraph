@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SiteGraph — Construction schedule intelligence on a Relate graph</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <h1>SiteGraph</h1>
+  <p class="subtitle">Construction schedule intelligence — every answer comes from a
+  <a href="https://relatedb.ai" target="_blank" rel="noopener">Relate</a> graph,
+  not from a language model. No API key, no account, no network.</p>
+  <div id="stats" class="stats"></div>
+</header>
+
+<main>
+  <section class="ask">
+    <h2>Ask the project</h2>
+    <form id="ask-form">
+      <input id="q" type="text" autocomplete="off"
+             placeholder="Why is the P1 pier shaft delayed?">
+      <button type="submit">Ask</button>
+    </form>
+    <div id="examples" class="chips"></div>
+    <div id="answer" class="answer" hidden>
+      <h3 id="answer-title"></h3>
+      <pre id="answer-text"></pre>
+      <div id="answer-evidence"></div>
+      <code id="answer-cypher"></code>
+    </div>
+  </section>
+
+  <section class="graph">
+    <h2>Schedule graph <span class="hint">— click a bar to inspect that task.
+    Dark outline = critical path. Red = delayed, blue = in progress.</span></h2>
+    <div id="chart"></div>
+    <div class="legend">
+      <span class="sw done"></span> done
+      <span class="sw progress"></span> in progress
+      <span class="sw delayed"></span> delayed
+      <span class="sw planned"></span> planned
+      <span class="sw crit"></span> critical path
+    </div>
+  </section>
+
+  <section class="risks">
+    <h2>Open risks</h2>
+    <ul id="risk-list"></ul>
+  </section>
+
+  <section class="about">
+    <h2>How it works</h2>
+    <p>The project — a six-pier high-speed rail viaduct — lives in a Relate
+    graph: 33 tasks, 8 crews, 6 pieces of equipment, 8 materials and 10 risks,
+    connected by <code>PRECEDES</code>, <code>ASSIGNED_TO</code>,
+    <code>USES</code>, <code>NEEDS</code> and <code>THREATENS</code>
+    relationships. Questions are parsed into Cypher and run against the
+    graph; the critical path is a forward/backward CPM pass over the same
+    edges. The store is a single Relate file (<code>graph.rl</code>), built
+    from <code>data/project.json</code> with
+    <code>python -m sitegraph load</code>.</p>
+  </section>
+</main>
+
+<footer>
+  <p>SiteGraph 1.0.0 · Built for the Relate by Neo4j Hackathon · MIT License</p>
+</footer>
+<script src="/app.js"></script>
+</body>
+</html>

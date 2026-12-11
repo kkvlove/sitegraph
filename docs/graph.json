@@ -1,0 +1,953 @@
+{
+ "project": {
+  "name": "Weisu High-Speed Rail Viaduct, Section K12+300–K15+800",
+  "dur": 188,
+  "as_of": "2026-11-04",
+  "chain": "T01,T02,T03,T04,T17,T18,T19,T20,T29,T30,T31,T32,T33"
+ },
+ "nodes": [
+  {
+   "id": "T01",
+   "kind": "task",
+   "label": "Site survey and setting out",
+   "status": "done",
+   "dur": 5,
+   "es": 0,
+   "ef": 5,
+   "tf": 0,
+   "crit": true,
+   "ps": "2026-09-01",
+   "pf": "2026-09-06"
+  },
+  {
+   "id": "T02",
+   "kind": "task",
+   "label": "Access road and site compound",
+   "status": "done",
+   "dur": 10,
+   "es": 5,
+   "ef": 15,
+   "tf": 0,
+   "crit": true,
+   "ps": "2026-09-06",
+   "pf": "2026-09-16"
+  },
+  {
+   "id": "T03",
+   "kind": "task",
+   "label": "Batching plant setup",
+   "status": "done",
+   "dur": 7,
+   "es": 15,
+   "ef": 22,
+   "tf": 0,
+   "crit": true,
+   "ps": "2026-09-16",
+   "pf": "2026-09-23"
+  },
+  {
+   "id": "T04",
+   "kind": "task",
+   "label": "Trial pile and load test",
+   "status": "done",
+   "dur": 12,
+   "es": 22,
+   "ef": 34,
+   "tf": 0,
+   "crit": true,
+   "ps": "2026-09-23",
+   "pf": "2026-10-05"
+  },
+  {
+   "id": "T05",
+   "kind": "task",
+   "label": "P1 bored piles (8 piles)",
+   "status": "done",
+   "dur": 18,
+   "es": 34,
+   "ef": 52,
+   "tf": 2,
+   "crit": false,
+   "ps": "2026-10-05",
+   "pf": "2026-10-23"
+  },
+  {
+   "id": "T09",
+   "kind": "task",
+   "label": "P2 bored piles (8 piles)",
+   "status": "done",
+   "dur": 18,
+   "es": 34,
+   "ef": 52,
+   "tf": 2,
+   "crit": false,
+   "ps": "2026-10-05",
+   "pf": "2026-10-23"
+  },
+  {
+   "id": "T13",
+   "kind": "task",
+   "label": "P3 bored piles (8 piles)",
+   "status": "in-progress",
+   "dur": 18,
+   "es": 34,
+   "ef": 52,
+   "tf": 2,
+   "crit": false,
+   "ps": "2026-10-05",
+   "pf": "2026-10-23"
+  },
+  {
+   "id": "T17",
+   "kind": "task",
+   "label": "P4 bored piles (8 piles, hard ground)",
+   "status": "planned",
+   "dur": 20,
+   "es": 34,
+   "ef": 54,
+   "tf": 0,
+   "crit": true,
+   "ps": "2026-10-05",
+   "pf": "2026-10-25"
+  },
+  {
+   "id": "T21",
+   "kind": "task",
+   "label": "P5 bored piles (8 piles, hard ground)",
+   "status": "planned",
+   "dur": 20,
+   "es": 34,
+   "ef": 54,
+   "tf": 0,
+   "crit": true,
+   "ps": "2026-10-05",
+   "pf": "2026-10-25"
+  },
+  {
+   "id": "T25",
+   "kind": "task",
+   "label": "P6 bored piles (8 piles, hard ground)",
+   "status": "planned",
+   "dur": 20,
+   "es": 34,
+   "ef": 54,
+   "tf": 0,
+   "crit": true,
+   "ps": "2026-10-05",
+   "pf": "2026-10-25"
+  },
+  {
+   "id": "T06",
+   "kind": "task",
+   "label": "P1 pile cap",
+   "status": "done",
+   "dur": 12,
+   "es": 52,
+   "ef": 64,
+   "tf": 2,
+   "crit": false,
+   "ps": "2026-10-23",
+   "pf": "2026-11-04"
+  },
+  {
+   "id": "T10",
+   "kind": "task",
+   "label": "P2 pile cap",
+   "status": "in-progress",
+   "dur": 12,
+   "es": 52,
+   "ef": 64,
+   "tf": 2,
+   "crit": false,
+   "ps": "2026-10-23",
+   "pf": "2026-11-04"
+  },
+  {
+   "id": "T14",
+   "kind": "task",
+   "label": "P3 pile cap",
+   "status": "planned",
+   "dur": 12,
+   "es": 52,
+   "ef": 64,
+   "tf": 2,
+   "crit": false,
+   "ps": "2026-10-23",
+   "pf": "2026-11-04"
+  },
+  {
+   "id": "T18",
+   "kind": "task",
+   "label": "P4 pile cap",
+   "status": "planned",
+   "dur": 12,
+   "es": 54,
+   "ef": 66,
+   "tf": 0,
+   "crit": true,
+   "ps": "2026-10-25",
+   "pf": "2026-11-06"
+  },
+  {
+   "id": "T22",
+   "kind": "task",
+   "label": "P5 pile cap",
+   "status": "planned",
+   "dur": 12,
+   "es": 54,
+   "ef": 66,
+   "tf": 0,
+   "crit": true,
+   "ps": "2026-10-25",
+   "pf": "2026-11-06"
+  },
+  {
+   "id": "T26",
+   "kind": "task",
+   "label": "P6 pile cap",
+   "status": "planned",
+   "dur": 12,
+   "es": 54,
+   "ef": 66,
+   "tf": 0,
+   "crit": true,
+   "ps": "2026-10-25",
+   "pf": "2026-11-06"
+  },
+  {
+   "id": "T07",
+   "kind": "task",
+   "label": "P1 pier shaft",
+   "status": "delayed",
+   "dur": 20,
+   "es": 64,
+   "ef": 84,
+   "tf": 2,
+   "crit": false,
+   "ps": "2026-11-04",
+   "pf": "2026-11-24"
+  },
+  {
+   "id": "T11",
+   "kind": "task",
+   "label": "P2 pier shaft",
+   "status": "planned",
+   "dur": 20,
+   "es": 64,
+   "ef": 84,
+   "tf": 2,
+   "crit": false,
+   "ps": "2026-11-04",
+   "pf": "2026-11-24"
+  },
+  {
+   "id": "T15",
+   "kind": "task",
+   "label": "P3 pier shaft",
+   "status": "planned",
+   "dur": 20,
+   "es": 64,
+   "ef": 84,
+   "tf": 2,
+   "crit": false,
+   "ps": "2026-11-04",
+   "pf": "2026-11-24"
+  },
+  {
+   "id": "T19",
+   "kind": "task",
+   "label": "P4 pier shaft",
+   "status": "planned",
+   "dur": 20,
+   "es": 66,
+   "ef": 86,
+   "tf": 0,
+   "crit": true,
+   "ps": "2026-11-06",
+   "pf": "2026-11-26"
+  },
+  {
+   "id": "T23",
+   "kind": "task",
+   "label": "P5 pier shaft",
+   "status": "planned",
+   "dur": 20,
+   "es": 66,
+   "ef": 86,
+   "tf": 0,
+   "crit": true,
+   "ps": "2026-11-06",
+   "pf": "2026-11-26"
+  },
+  {
+   "id": "T27",
+   "kind": "task",
+   "label": "P6 pier shaft",
+   "status": "planned",
+   "dur": 20,
+   "es": 66,
+   "ef": 86,
+   "tf": 0,
+   "crit": true,
+   "ps": "2026-11-06",
+   "pf": "2026-11-26"
+  },
+  {
+   "id": "T08",
+   "kind": "task",
+   "label": "P1 box girder erection",
+   "status": "planned",
+   "dur": 25,
+   "es": 84,
+   "ef": 109,
+   "tf": 2,
+   "crit": false,
+   "ps": "2026-11-24",
+   "pf": "2026-12-19"
+  },
+  {
+   "id": "T12",
+   "kind": "task",
+   "label": "P2 box girder erection",
+   "status": "planned",
+   "dur": 25,
+   "es": 84,
+   "ef": 109,
+   "tf": 2,
+   "crit": false,
+   "ps": "2026-11-24",
+   "pf": "2026-12-19"
+  },
+  {
+   "id": "T16",
+   "kind": "task",
+   "label": "P3 box girder erection",
+   "status": "planned",
+   "dur": 25,
+   "es": 84,
+   "ef": 109,
+   "tf": 2,
+   "crit": false,
+   "ps": "2026-11-24",
+   "pf": "2026-12-19"
+  },
+  {
+   "id": "T20",
+   "kind": "task",
+   "label": "P4 box girder erection",
+   "status": "planned",
+   "dur": 25,
+   "es": 86,
+   "ef": 111,
+   "tf": 0,
+   "crit": true,
+   "ps": "2026-11-26",
+   "pf": "2026-12-21"
+  },
+  {
+   "id": "T24",
+   "kind": "task",
+   "label": "P5 box girder erection",
+   "status": "planned",
+   "dur": 25,
+   "es": 86,
+   "ef": 111,
+   "tf": 0,
+   "crit": true,
+   "ps": "2026-11-26",
+   "pf": "2026-12-21"
+  },
+  {
+   "id": "T28",
+   "kind": "task",
+   "label": "P6 box girder erection",
+   "status": "planned",
+   "dur": 25,
+   "es": 86,
+   "ef": 111,
+   "tf": 0,
+   "crit": true,
+   "ps": "2026-11-26",
+   "pf": "2026-12-21"
+  },
+  {
+   "id": "T29",
+   "kind": "task",
+   "label": "Deck waterproofing and parapets",
+   "status": "planned",
+   "dur": 15,
+   "es": 111,
+   "ef": 126,
+   "tf": 0,
+   "crit": true,
+   "ps": "2026-12-21",
+   "pf": "2027-01-05"
+  },
+  {
+   "id": "T30",
+   "kind": "task",
+   "label": "Track slab installation",
+   "status": "planned",
+   "dur": 20,
+   "es": 126,
+   "ef": 146,
+   "tf": 0,
+   "crit": true,
+   "ps": "2027-01-05",
+   "pf": "2027-01-25"
+  },
+  {
+   "id": "T31",
+   "kind": "task",
+   "label": "Catenary masts and rails",
+   "status": "planned",
+   "dur": 14,
+   "es": 146,
+   "ef": 160,
+   "tf": 0,
+   "crit": true,
+   "ps": "2027-01-25",
+   "pf": "2027-02-08"
+  },
+  {
+   "id": "T32",
+   "kind": "task",
+   "label": "Systems testing and commissioning",
+   "status": "planned",
+   "dur": 18,
+   "es": 160,
+   "ef": 178,
+   "tf": 0,
+   "crit": true,
+   "ps": "2027-02-08",
+   "pf": "2027-02-26"
+  },
+  {
+   "id": "T33",
+   "kind": "task",
+   "label": "Handover and documentation",
+   "status": "planned",
+   "dur": 10,
+   "es": 178,
+   "ef": 188,
+   "tf": 0,
+   "crit": true,
+   "ps": "2027-02-26",
+   "pf": "2027-03-08"
+  },
+  {
+   "id": "R1",
+   "kind": "risk",
+   "label": "Concrete supply delay",
+   "impact": "high"
+  },
+  {
+   "id": "R2",
+   "kind": "risk",
+   "label": "Heavy rain season",
+   "impact": "medium"
+  },
+  {
+   "id": "R3",
+   "kind": "risk",
+   "label": "Underground utility conflict",
+   "impact": "high"
+  },
+  {
+   "id": "R4",
+   "kind": "risk",
+   "label": "Design change: pier height",
+   "impact": "high"
+  },
+  {
+   "id": "R5",
+   "kind": "risk",
+   "label": "Rebar price surge",
+   "impact": "low"
+  },
+  {
+   "id": "R6",
+   "kind": "risk",
+   "label": "Gantry crane breakdown",
+   "impact": "high"
+  },
+  {
+   "id": "R7",
+   "kind": "risk",
+   "label": "Labour shortage",
+   "impact": "medium"
+  },
+  {
+   "id": "R8",
+   "kind": "risk",
+   "label": "Pile integrity rework",
+   "impact": "medium"
+  },
+  {
+   "id": "R9",
+   "kind": "risk",
+   "label": "Environmental stop-work",
+   "impact": "medium"
+  },
+  {
+   "id": "R10",
+   "kind": "risk",
+   "label": "Adjacent traffic restriction",
+   "impact": "low"
+  }
+ ],
+ "links": [
+  {
+   "src": "T01",
+   "dst": "T02",
+   "kind": "precedes"
+  },
+  {
+   "src": "T02",
+   "dst": "T03",
+   "kind": "precedes"
+  },
+  {
+   "src": "T03",
+   "dst": "T04",
+   "kind": "precedes"
+  },
+  {
+   "src": "T04",
+   "dst": "T25",
+   "kind": "precedes"
+  },
+  {
+   "src": "T04",
+   "dst": "T21",
+   "kind": "precedes"
+  },
+  {
+   "src": "T04",
+   "dst": "T17",
+   "kind": "precedes"
+  },
+  {
+   "src": "T04",
+   "dst": "T13",
+   "kind": "precedes"
+  },
+  {
+   "src": "T04",
+   "dst": "T09",
+   "kind": "precedes"
+  },
+  {
+   "src": "T04",
+   "dst": "T05",
+   "kind": "precedes"
+  },
+  {
+   "src": "T05",
+   "dst": "T06",
+   "kind": "precedes"
+  },
+  {
+   "src": "T06",
+   "dst": "T07",
+   "kind": "precedes"
+  },
+  {
+   "src": "T07",
+   "dst": "T08",
+   "kind": "precedes"
+  },
+  {
+   "src": "T08",
+   "dst": "T29",
+   "kind": "precedes"
+  },
+  {
+   "src": "T09",
+   "dst": "T10",
+   "kind": "precedes"
+  },
+  {
+   "src": "T10",
+   "dst": "T11",
+   "kind": "precedes"
+  },
+  {
+   "src": "T11",
+   "dst": "T12",
+   "kind": "precedes"
+  },
+  {
+   "src": "T12",
+   "dst": "T29",
+   "kind": "precedes"
+  },
+  {
+   "src": "T13",
+   "dst": "T14",
+   "kind": "precedes"
+  },
+  {
+   "src": "T14",
+   "dst": "T15",
+   "kind": "precedes"
+  },
+  {
+   "src": "T15",
+   "dst": "T16",
+   "kind": "precedes"
+  },
+  {
+   "src": "T16",
+   "dst": "T29",
+   "kind": "precedes"
+  },
+  {
+   "src": "T17",
+   "dst": "T18",
+   "kind": "precedes"
+  },
+  {
+   "src": "T18",
+   "dst": "T19",
+   "kind": "precedes"
+  },
+  {
+   "src": "T19",
+   "dst": "T20",
+   "kind": "precedes"
+  },
+  {
+   "src": "T20",
+   "dst": "T29",
+   "kind": "precedes"
+  },
+  {
+   "src": "T21",
+   "dst": "T22",
+   "kind": "precedes"
+  },
+  {
+   "src": "T22",
+   "dst": "T23",
+   "kind": "precedes"
+  },
+  {
+   "src": "T23",
+   "dst": "T24",
+   "kind": "precedes"
+  },
+  {
+   "src": "T24",
+   "dst": "T29",
+   "kind": "precedes"
+  },
+  {
+   "src": "T25",
+   "dst": "T26",
+   "kind": "precedes"
+  },
+  {
+   "src": "T26",
+   "dst": "T27",
+   "kind": "precedes"
+  },
+  {
+   "src": "T27",
+   "dst": "T28",
+   "kind": "precedes"
+  },
+  {
+   "src": "T28",
+   "dst": "T29",
+   "kind": "precedes"
+  },
+  {
+   "src": "T29",
+   "dst": "T30",
+   "kind": "precedes"
+  },
+  {
+   "src": "T30",
+   "dst": "T31",
+   "kind": "precedes"
+  },
+  {
+   "src": "T31",
+   "dst": "T32",
+   "kind": "precedes"
+  },
+  {
+   "src": "T32",
+   "dst": "T33",
+   "kind": "precedes"
+  },
+  {
+   "src": "R1",
+   "dst": "T07",
+   "kind": "threatens"
+  },
+  {
+   "src": "R2",
+   "dst": "T29",
+   "kind": "threatens"
+  },
+  {
+   "src": "R3",
+   "dst": "T13",
+   "kind": "threatens"
+  },
+  {
+   "src": "R4",
+   "dst": "T23",
+   "kind": "threatens"
+  },
+  {
+   "src": "R4",
+   "dst": "T21",
+   "kind": "threatens"
+  },
+  {
+   "src": "R5",
+   "dst": "T10",
+   "kind": "threatens"
+  },
+  {
+   "src": "R6",
+   "dst": "T28",
+   "kind": "threatens"
+  },
+  {
+   "src": "R6",
+   "dst": "T24",
+   "kind": "threatens"
+  },
+  {
+   "src": "R6",
+   "dst": "T20",
+   "kind": "threatens"
+  },
+  {
+   "src": "R6",
+   "dst": "T16",
+   "kind": "threatens"
+  },
+  {
+   "src": "R6",
+   "dst": "T12",
+   "kind": "threatens"
+  },
+  {
+   "src": "R6",
+   "dst": "T08",
+   "kind": "threatens"
+  },
+  {
+   "src": "R7",
+   "dst": "T07",
+   "kind": "threatens"
+  },
+  {
+   "src": "R8",
+   "dst": "T09",
+   "kind": "threatens"
+  },
+  {
+   "src": "R8",
+   "dst": "T04",
+   "kind": "threatens"
+  },
+  {
+   "src": "R9",
+   "dst": "T02",
+   "kind": "threatens"
+  },
+  {
+   "src": "R10",
+   "dst": "T25",
+   "kind": "threatens"
+  }
+ ],
+ "crews": [
+  {
+   "tid": "T33",
+   "cid": "C1",
+   "name": "Survey crew"
+  },
+  {
+   "tid": "T01",
+   "cid": "C1",
+   "name": "Survey crew"
+  },
+  {
+   "tid": "T29",
+   "cid": "C2",
+   "name": "Earthworks crew"
+  },
+  {
+   "tid": "T03",
+   "cid": "C2",
+   "name": "Earthworks crew"
+  },
+  {
+   "tid": "T02",
+   "cid": "C2",
+   "name": "Earthworks crew"
+  },
+  {
+   "tid": "T17",
+   "cid": "C3",
+   "name": "Piling crew A"
+  },
+  {
+   "tid": "T09",
+   "cid": "C3",
+   "name": "Piling crew A"
+  },
+  {
+   "tid": "T05",
+   "cid": "C3",
+   "name": "Piling crew A"
+  },
+  {
+   "tid": "T04",
+   "cid": "C3",
+   "name": "Piling crew A"
+  },
+  {
+   "tid": "T25",
+   "cid": "C4",
+   "name": "Piling crew B"
+  },
+  {
+   "tid": "T21",
+   "cid": "C4",
+   "name": "Piling crew B"
+  },
+  {
+   "tid": "T13",
+   "cid": "C4",
+   "name": "Piling crew B"
+  },
+  {
+   "tid": "T27",
+   "cid": "C5",
+   "name": "Rebar and formwork crew"
+  },
+  {
+   "tid": "T26",
+   "cid": "C5",
+   "name": "Rebar and formwork crew"
+  },
+  {
+   "tid": "T23",
+   "cid": "C5",
+   "name": "Rebar and formwork crew"
+  },
+  {
+   "tid": "T22",
+   "cid": "C5",
+   "name": "Rebar and formwork crew"
+  },
+  {
+   "tid": "T19",
+   "cid": "C5",
+   "name": "Rebar and formwork crew"
+  },
+  {
+   "tid": "T18",
+   "cid": "C5",
+   "name": "Rebar and formwork crew"
+  },
+  {
+   "tid": "T15",
+   "cid": "C5",
+   "name": "Rebar and formwork crew"
+  },
+  {
+   "tid": "T14",
+   "cid": "C5",
+   "name": "Rebar and formwork crew"
+  },
+  {
+   "tid": "T11",
+   "cid": "C5",
+   "name": "Rebar and formwork crew"
+  },
+  {
+   "tid": "T10",
+   "cid": "C5",
+   "name": "Rebar and formwork crew"
+  },
+  {
+   "tid": "T07",
+   "cid": "C5",
+   "name": "Rebar and formwork crew"
+  },
+  {
+   "tid": "T06",
+   "cid": "C5",
+   "name": "Rebar and formwork crew"
+  },
+  {
+   "tid": "T28",
+   "cid": "C7",
+   "name": "Girder erection crew"
+  },
+  {
+   "tid": "T24",
+   "cid": "C7",
+   "name": "Girder erection crew"
+  },
+  {
+   "tid": "T20",
+   "cid": "C7",
+   "name": "Girder erection crew"
+  },
+  {
+   "tid": "T16",
+   "cid": "C7",
+   "name": "Girder erection crew"
+  },
+  {
+   "tid": "T12",
+   "cid": "C7",
+   "name": "Girder erection crew"
+  },
+  {
+   "tid": "T08",
+   "cid": "C7",
+   "name": "Girder erection crew"
+  },
+  {
+   "tid": "T32",
+   "cid": "C8",
+   "name": "Track crew"
+  },
+  {
+   "tid": "T31",
+   "cid": "C8",
+   "name": "Track crew"
+  },
+  {
+   "tid": "T30",
+   "cid": "C8",
+   "name": "Track crew"
+  }
+ ],
+ "critical_path": [
+  "T01",
+  "T02",
+  "T03",
+  "T04",
+  "T17",
+  "T18",
+  "T19",
+  "T20",
+  "T29",
+  "T30",
+  "T31",
+  "T32",
+  "T33"
+ ]
+}
